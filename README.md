@@ -99,36 +99,21 @@ A selection of websites and e-commerce projects I've worked on across **Shopify,
 
 ## 🌐 Informative / Business Websites
 
-* [Sakurion](https://sakurion.net/)
 * [Muse Medical CT](https://musemedicalct.com/)
 * [Diviniti by Smita](https://divinitiebysmita.com/)
 * [Confluencr](https://confluencr.com/)
-* [Secure Future Property](https://securefutureproperty.com.au/)
-* [Dipti Makeup Artist](https://diptimakeupartist.com/)
 * [Juno Security](https://www.junosecurity.ca/)
 * [Airdrie Bouncy Castles](https://airdriebouncycastles.ca/)
 * [Shopify SEO Consultant](https://shopifyseoconsultant.com/)
 * [Uber Remote](https://uberremote.com/)
-* [Coder Valley Solution](https://codervalleysolution.com/)
-* [Organic Burg](https://organicburg.ca/)
 * [Success Sensation](https://www.successsensation.com/)
 * [Mortgage Premiers](https://mortgagepremiers.com.au/)
-* [Loans Sorted](https://www.loanssorted.com.au/)
-* [Elix Earth](https://elixearth.com/)
 * [Adult SEO](https://adultseo.org/)
 * [Adult SEO](https://adult-seo.com/)
 * [Belot](https://belot.com.au/)
 * [WP Cats](https://www.wpcats.com/)
 * [Chrissy Blue Ridge Realty](https://chrissyblueridgerealty.com/)
 
----
-
-## 🛒 WordPress / WooCommerce Websites
-
-* [Crafting Era](https://craftingera.com/)
-* [Rishi Vally Herbals](http://rishivallyherbals.com/)
-* [Alternative Healer](https://www.alternativehealer.ca/)
-* [Bangkok First Aid](https://bangkokfirstaid.com/)
 
 ---
 
